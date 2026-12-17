@@ -1,0 +1,2 @@
+Counter({'S2': 2934, 'S3': 217, 'S1': 100})
+Distinct IDs: 3174
